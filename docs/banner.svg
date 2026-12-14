@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="270" viewBox="0 0 1160 270" role="img" aria-labelledby="heading">
+  <title id="heading">ShelfDesk by Diaboliko</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#081f39"/><stop offset="1" stop-color="#16467c"/></linearGradient>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#92e7ff"/><stop offset="1" stop-color="#409afa"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#abcff6" opacity=".20"/></pattern>
+  </defs>
+  <rect width="1160" height="270" rx="22" fill="url(#bg)"/>
+  <rect x="615" width="530" height="270" fill="url(#grid)"/>
+  <g fill="#f3f8ff" font-family="Segoe UI,Arial,sans-serif">
+    <text x="66" y="146" font-size="99" letter-spacing="-5" font-weight="700">ShelfDesk</text>
+    <text x="72" y="200" font-size="29" fill="#add8ff">by Diaboliko</text>
+  </g>
+  <g transform="translate(735 40)">
+    <rect x="2" y="41" width="35" height="136" rx="5" fill="#a2d9ff"/>
+    <rect x="43" y="5" width="60" height="172" rx="6" fill="url(#sky)"/>
+    <rect x="110" y="27" width="27" height="150" rx="4" fill="#edf6ff"/>
+    <rect x="143" y="45" width="42" height="132" rx="4" fill="#f9be70"/>
+    <g transform="rotate(-20 192 172)">
+      <rect x="202" y="29" width="47" height="148" rx="5" fill="#6ba6ea"/>
+      <path d="M209 45h33m-33 9h33m-33 102h33" stroke="#d7efff" stroke-width="4"/>
+    </g>
+    <path d="M55 27h36M55 38h36M55 155h36M151 64h26M151 154h26" stroke="#16447f" opacity=".68" stroke-width="5"/>
+    <circle cx="73" cy="122" r="12" fill="#16447f"/>
+    <path d="M-25 184h356" stroke="#d9eaff" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

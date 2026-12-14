@@ -1,0 +1,62 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ShelfDesk",
+  "version": "1.0.0",
+  "identifier": "dev.diaboliko.shelfdesk",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "ShelfDesk",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 1050,
+        "minHeight": 720,
+        "resizable": true,
+        "maximized": true,
+        "fullscreen": false,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["msi", "nsis"],
+    "category": "Education",
+    "shortDescription": "Offline catalog for small libraries and personal collections",
+    "longDescription": "Manage books and shelf locations with local storage, CSV import and PDF export.",
+    "copyright": "© 2026 Diaboliko",
+    "publisher": "Diaboliko",
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["English", "Italian"],
+        "displayLanguageSelector": true,
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "template": "windows/installer.nsi",
+        "installerHooks": "windows/hooks.nsh"
+      },
+      "wix": {
+        "language": ["en-US", "it-IT"],
+        "upgradeCode": "c616e89d-af19-485f-9b44-58717147e656",
+        "fragmentPaths": ["windows/autostart.wxs"],
+        "componentRefs": ["LibraryAutostart"]
+      }
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ]
+  }
+}

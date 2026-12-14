@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?if $(sys.BUILDARCH)="x86"?>
+  <?define Win64 = "no" ?>
+<?else?>
+  <?define Win64 = "yes" ?>
+<?endif?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Fragment>
+    <DirectoryRef Id="INSTALLDIR">
+      <!-- A stable, single HKCU value; Windows Installer removes it on uninstall. -->
+      <Component Id="LibraryAutostart" Guid="D1086898-8413-4DB6-AF23-0A497E6B0E60" Win64="$(var.Win64)">
+        <Condition>SHELFDESK_AUTOSTART = 1</Condition>
+        <RegistryValue Root="HKCU"
+          Key="Software\Microsoft\Windows\CurrentVersion\Run"
+          Name="dev.diaboliko.shelfdesk"
+          Type="string" Value="&quot;[!Path]&quot;" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+  </Fragment>
+</Wix>
